@@ -1,0 +1,2 @@
+Ranchi University Time Table
+Student who are studying with Ranchi University in Under Graduate and Graduate Courses as Regular and Private Student can download [Ranchi University Time Table](http://www.thestudyblog.in/2017/06/ranchi-university-time-table.html) 2018. The annual exam is going to conduct in the Month of June/ July.
